@@ -4,4 +4,4 @@ For root finding, original homework asked about convergence rates; the code conf
 
 For quadrature, the original homework asked about error in the Simpson and Trapezoid rules; the code confirmed, by considering ratios (i.e., (I_N − I_2N) / (I_2N − I_4N), where I_M is the value of the approximation for M subintervals), that Simpson is 4th order and Trapezoid is 2nd. 
 
-For Forward Euler, Improved Euler, and Runge-Kutta 4th order, the number e was computed by solving y'=y, y(0) = 1; to get within five decimal places, it took ~250000, ~250, and ~10 steps, respectively, as the theory predicts.  
+For Forward Euler, Improved Euler, and Runge-Kutta 4th order, the number e was computed by solving y'=y, y(0) = 1; to get within five decimal places, it took ~250000, ~250, and ~10 steps, respectively (which is the order the theory predicts).  
